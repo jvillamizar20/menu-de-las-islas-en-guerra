@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="probandofuncionamientodelmenu/probandofuncionamientodelmenu.vcxproj" Id="6d1a454f-b686-4422-bdca-3de0e9bafaa4" />
+</Solution>
